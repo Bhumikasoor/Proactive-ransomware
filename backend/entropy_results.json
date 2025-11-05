@@ -1,0 +1,134 @@
+[
+    {
+        "name": "testfile_0.txt",
+        "entropy": 3.5263039714678293,
+        "size": 31,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_1.txt",
+        "entropy": 6.493689159646524,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_10.txt",
+        "entropy": 6.4938386476037655,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_11.txt",
+        "entropy": 6.4922065511789135,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_12.txt",
+        "entropy": 6.478512298064096,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_13.txt",
+        "entropy": 6.480723042566503,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_14.txt",
+        "entropy": 6.4884093482035485,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_15.txt",
+        "entropy": 6.491617432114625,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_16.txt",
+        "entropy": 6.485573521817711,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_17.txt",
+        "entropy": 6.484777924023588,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_18.txt",
+        "entropy": 6.482170475627572,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_19.txt",
+        "entropy": 6.488714462445412,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_2.txt",
+        "entropy": 4.7541156656249814,
+        "size": 124,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_20.txt",
+        "entropy": 4.6570529990530956,
+        "size": 2645,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_21.txt",
+        "entropy": 7.953547830085794,
+        "size": 4096,
+        "level": "danger"
+    },
+    {
+        "name": "testfile_3.txt",
+        "entropy": 6.4909176952392915,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_4.txt",
+        "entropy": 6.486898807140471,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_5.txt",
+        "entropy": 6.46950466339912,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_6.txt",
+        "entropy": 6.492387921811236,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_7.txt",
+        "entropy": 6.4990756091462645,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_8.txt",
+        "entropy": 6.489797948863979,
+        "size": 1024,
+        "level": "safe"
+    },
+    {
+        "name": "testfile_9.txt",
+        "entropy": 6.498104892705998,
+        "size": 1024,
+        "level": "safe"
+    }
+]
