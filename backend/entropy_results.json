@@ -37,8 +37,8 @@
     },
     {
         "name": "testfile_14.txt",
-        "entropy": 6.4884093482035485,
-        "size": 1024,
+        "entropy": 4.18078364228907,
+        "size": 685,
         "level": "safe"
     },
     {
@@ -73,8 +73,8 @@
     },
     {
         "name": "testfile_2.txt",
-        "entropy": 4.7541156656249814,
-        "size": 124,
+        "entropy": 6.334339828966892,
+        "size": 9974,
         "level": "safe"
     },
     {

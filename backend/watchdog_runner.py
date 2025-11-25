@@ -1,7 +1,7 @@
 import os
 import json
 from entropy_mointer import classify_file
-WATCH_FOLDER = r"D:\projects\Ransomware_Early_Warning\backend\test_files"
+WATCH_FOLDER = r"C:\Users\HP\Desktop\Ransomware_Early_Warning\backend\test_files"
 RESULTS_PATH = "entropy_results.json"
 
 def analyze_folder_and_write_results():

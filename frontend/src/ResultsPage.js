@@ -1,5 +1,13 @@
 import React, { useEffect, useState } from "react";
-import { LineChart, Line, CartesianGrid, XAxis, YAxis, Tooltip, ResponsiveContainer } from "recharts";
+import {
+  LineChart,
+  Line,
+  CartesianGrid,
+  XAxis,
+  YAxis,
+  Tooltip,
+  ResponsiveContainer,
+} from "recharts";
 import "./index.css";
 
 function ResultsPage() {
@@ -13,6 +21,13 @@ function ResultsPage() {
         console.log("Fetched data:", data);
         setAnalysisData(data);
         setLoading(false);
+
+        // ✅ Check for danger files and show alert popup
+        const dangerFiles = data.filter((item) => item.level === "danger");
+        if (dangerFiles.length > 0) {
+          const filenames = dangerFiles.map((f) => f.name).join(", ");
+          alert(`⚠️ ALERT! Dangerous file(s) detected:\n${filenames}`);
+        }
       })
       .catch((err) => {
         console.error("Error fetching data:", err);
@@ -25,7 +40,11 @@ function ResultsPage() {
   }
 
   if (!analysisData || analysisData.length === 0) {
-    return <p style={{ textAlign: "center", marginTop: 20 }}>No analysis data available.</p>;
+    return (
+      <p style={{ textAlign: "center", marginTop: 20 }}>
+        No analysis data available.
+      </p>
+    );
   }
 
   const chartData = analysisData.map((item) => ({
@@ -74,14 +93,25 @@ function ResultsPage() {
         </tbody>
       </table>
 
-      <h4 style={{ marginTop: 20 }}>Total Entropy: {totalEntropy.toFixed(4)}</h4>
+      <h4 style={{ marginTop: 20 }}>
+        Total Entropy: {totalEntropy.toFixed(4)}
+      </h4>
 
-      <h3 style={{ marginTop: 40, textAlign: "center", color: "#41a4ff" }}>
+      <h3
+        style={{
+          marginTop: 40,
+          textAlign: "center",
+          color: "#41a4ff",
+        }}
+      >
         Entropy Chart
       </h3>
 
       <ResponsiveContainer width="100%" height={300}>
-        <LineChart data={chartData} margin={{ top: 5, right: 20, bottom: 5, left: 0 }}>
+        <LineChart
+          data={chartData}
+          margin={{ top: 5, right: 20, bottom: 5, left: 0 }}
+        >
           <Line type="monotone" dataKey="entropy" stroke="#00ffff" strokeWidth={2} />
           <CartesianGrid stroke="#ccc" strokeDasharray="5 5" />
           <XAxis dataKey="name" interval={0} angle={-35} textAnchor="end" height={70} />
@@ -89,10 +119,6 @@ function ResultsPage() {
           <Tooltip />
         </LineChart>
       </ResponsiveContainer>
-
-      <footer>
-        © 2025 Ransomware Detection App. All rights reserved.
-      </footer>
     </div>
   );
 }
