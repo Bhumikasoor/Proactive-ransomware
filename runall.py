@@ -2,34 +2,112 @@ import subprocess
 import time
 import os
 
-# Paths
-backend_path = os.path.join(os.getcwd(), "backend")
-frontend_path = os.path.join(os.getcwd(), "frontend")
+# ==============================
+# PATHS
+# ==============================
+ROOT_DIR = os.path.abspath(os.getcwd())
+BACKEND_DIR = os.path.join(ROOT_DIR, "backend")
+FRONTEND_DIR = os.path.join(ROOT_DIR, "frontend")
 
-# Start folder_watcher.py
-print("🚀 Starting Folder Watcher...")
-watcher = subprocess.Popen(["python", "folder_watcher.py"], cwd=backend_path)
+processes = []  # store tuples (name, popen)
 
-# Wait a little before starting Flask
-time.sleep(2)
 
-# Start Flask backend
-print("⚙️ Starting Flask backend (main.py)...")
-backend = subprocess.Popen(["python", "main.py"], cwd=backend_path)
+def start_process(name: str, cmd: list, cwd: str, use_shell: bool = False, delay: float = 0):
+    """
+    Starts a subprocess and stores it for cleanup.
+    """
+    print(f"\n🚀 Starting {name} ...")
+    print(f"   ➤ Command: {cmd}")
+    print(f"   ➤ Location: {cwd}")
 
-# Wait before starting React frontend
-time.sleep(3)
+    try:
+        p = subprocess.Popen(cmd, cwd=cwd, shell=use_shell)
+        processes.append((name, p))
+        time.sleep(delay)
+        return p
+    except Exception as e:
+        print(f"❌ Error starting {name}: {e}")
+        return None
 
-# Start React frontend
-print("🌐 Starting React frontend (npm start)...")
-frontend = subprocess.Popen(["npm", "start"], cwd=frontend_path, shell=True)
 
-try:
-    watcher.wait()
-    backend.wait()
-    frontend.wait()
-except KeyboardInterrupt:
-    print("\n🛑 Shutting down all processes...")
-    watcher.terminate()
-    backend.terminate()
-    frontend.terminate()
+def stop_all_processes():
+    """
+    Gracefully stops all running child processes.
+    """
+    print("\n🛑 Stopping all running processes...")
+
+    # Attempt graceful shutdown first
+    for name, p in processes:
+        if p and p.poll() is None:
+            print(f"🔻 Terminating {name}...")
+            try:
+                p.terminate()
+            except Exception as e:
+                print(f"⚠ Could not terminate {name}: {e}")
+
+    time.sleep(2)
+
+    # Force kill remaining ones
+    for name, p in processes:
+        if p and p.poll() is None:
+            print(f"💀 Force killing {name}...")
+            try:
+                p.kill()
+            except Exception as e:
+                print(f"⚠ Could not kill {name}: {e}")
+
+    print("✅ All processes closed successfully.")
+
+
+
+# ====================================================
+# MAIN LAUNCHER
+# ====================================================
+if __name__ == "__main__":
+    print("====================================================")
+    print(" 🚀 PROACTIVE RANSOMWARE EARLY WARNING SYSTEM - LAUNCH")
+    print("====================================================")
+
+    print(f"\n📂 Root Directory  : {ROOT_DIR}")
+    print(f"📂 Backend Folder  : {BACKEND_DIR}")
+    print(f"📂 Frontend Folder : {FRONTEND_DIR}")
+
+    # 1️⃣ Start Folder Watcher
+    start_process(
+        name="Folder Watcher",
+        cmd=["python", "folder_watcher.py"],
+        cwd=BACKEND_DIR,
+        delay=2,
+    )
+
+    # 2️⃣ Start Flask Backend
+    start_process(
+        name="Flask Backend",
+        cmd=["python", "main.py"],
+        cwd=BACKEND_DIR,
+        delay=3,
+    )
+
+    # 3️⃣ Start React Frontend
+    start_process(
+        name="React Frontend",
+        cmd=["npm", "start"],
+        cwd=FRONTEND_DIR,
+        use_shell=True,
+    )
+
+    print("\n✨ System fully launched!")
+    print("   • Folder Watcher Running")
+    print("   • Flask Backend Running")
+    print("   • React Dashboard Running")
+    print("\nPress CTRL + C at any time to shutdown everything.\n")
+
+    try:
+        while True:
+            time.sleep(1)
+    except KeyboardInterrupt:
+        print("\n⌨ CTRL+C detected.")
+        stop_all_processes()
+    except Exception as e:
+        print(f"\n❌ Unexpected error: {e}")
+        stop_all_processes()

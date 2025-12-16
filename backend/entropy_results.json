@@ -1,134 +1,288 @@
 [
-    {
-        "name": "testfile_0.txt",
-        "entropy": 3.5263039714678293,
-        "size": 31,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_1.txt",
-        "entropy": 6.493689159646524,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_10.txt",
-        "entropy": 6.4938386476037655,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_11.txt",
-        "entropy": 6.4922065511789135,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_12.txt",
-        "entropy": 6.478512298064096,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_13.txt",
-        "entropy": 6.480723042566503,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_14.txt",
-        "entropy": 4.18078364228907,
-        "size": 685,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_15.txt",
-        "entropy": 6.491617432114625,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_16.txt",
-        "entropy": 6.485573521817711,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_17.txt",
-        "entropy": 6.484777924023588,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_18.txt",
-        "entropy": 6.482170475627572,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_19.txt",
-        "entropy": 6.488714462445412,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_2.txt",
-        "entropy": 6.334339828966892,
-        "size": 9974,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_20.txt",
-        "entropy": 4.6570529990530956,
-        "size": 2645,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_21.txt",
-        "entropy": 7.953547830085794,
-        "size": 4096,
-        "level": "danger"
-    },
-    {
-        "name": "testfile_3.txt",
-        "entropy": 6.4909176952392915,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_4.txt",
-        "entropy": 6.486898807140471,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_5.txt",
-        "entropy": 6.46950466339912,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_6.txt",
-        "entropy": 6.492387921811236,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_7.txt",
-        "entropy": 6.4990756091462645,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_8.txt",
-        "entropy": 6.489797948863979,
-        "size": 1024,
-        "level": "safe"
-    },
-    {
-        "name": "testfile_9.txt",
-        "entropy": 6.498104892705998,
-        "size": 1024,
-        "level": "safe"
-    }
+  {
+    "name": "testfile_0.txt",
+    "file_name": "testfile_0.txt",
+    "size": 31,
+    "entropy": 3.5263,
+    "level": "safe",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": false,
+    "ml_score": 0.2,
+    "final_level": "safe",
+    "timestamp": "2025-12-05T20:45:01"
+  },
+  {
+    "name": "testfile_1.txt",
+    "file_name": "testfile_1.txt",
+    "size": 1024,
+    "entropy": 6.4937,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:02"
+  },
+  {
+    "name": "testfile_10.txt",
+    "file_name": "testfile_10.txt",
+    "size": 1024,
+    "entropy": 6.4938,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:03"
+  },
+  {
+    "name": "testfile_11.txt",
+    "file_name": "testfile_11.txt",
+    "size": 1024,
+    "entropy": 6.4922,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:04"
+  },
+  {
+    "name": "testfile_12.txt",
+    "file_name": "testfile_12.txt",
+    "size": 1024,
+    "entropy": 6.4785,
+    "level": "safe",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": false,
+    "ml_score": 0.2,
+    "final_level": "safe",
+    "timestamp": "2025-12-05T20:45:05"
+  },
+  {
+    "name": "testfile_13.txt",
+    "file_name": "testfile_13.txt",
+    "size": 1024,
+    "entropy": 6.4807,
+    "level": "safe",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": false,
+    "ml_score": 0.2,
+    "final_level": "safe",
+    "timestamp": "2025-12-05T20:45:06"
+  },
+  {
+    "name": "testfile_14.txt",
+    "file_name": "testfile_14.txt",
+    "size": 685,
+    "entropy": 4.1808,
+    "level": "safe",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": false,
+    "ml_score": 0.2,
+    "final_level": "safe",
+    "timestamp": "2025-12-05T20:45:07"
+  },
+  {
+    "name": "testfile_15.txt",
+    "file_name": "testfile_15.txt",
+    "size": 1024,
+    "entropy": 6.4916,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:08"
+  },
+  {
+    "name": "testfile_16.txt",
+    "file_name": "testfile_16.txt",
+    "size": 1024,
+    "entropy": 6.4856,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:09"
+  },
+  {
+    "name": "testfile_17.txt",
+    "file_name": "testfile_17.txt",
+    "size": 1024,
+    "entropy": 6.4848,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:10"
+  },
+  {
+    "name": "testfile_18.txt",
+    "file_name": "testfile_18.txt",
+    "size": 1024,
+    "entropy": 6.4822,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:11"
+  },
+  {
+    "name": "testfile_19.txt",
+    "file_name": "testfile_19.txt",
+    "size": 1024,
+    "entropy": 6.4887,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:12"
+  },
+  {
+    "name": "testfile_2.txt",
+    "file_name": "testfile_2.txt",
+    "size": 9974,
+    "entropy": 6.3343,
+    "level": "safe",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": false,
+    "ml_score": 0.2,
+    "final_level": "safe",
+    "timestamp": "2025-12-05T20:45:13"
+  },
+  {
+    "name": "testfile_20.txt",
+    "file_name": "testfile_20.txt",
+    "size": 2645,
+    "entropy": 4.6571,
+    "level": "safe",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": false,
+    "ml_score": 0.2,
+    "final_level": "safe",
+    "timestamp": "2025-12-05T20:45:14"
+  },
+  {
+    "name": "testfile_21.txt",
+    "file_name": "testfile_21.txt",
+    "size": 4096,
+    "entropy": 7.9535,
+    "level": "danger",
+    "quarantined": true,
+    "quarantine_path": "backend/quarantine/testfile_21.txt",
+    "ml_anomaly": true,
+    "ml_score": -1.0,
+    "final_level": "danger",
+    "timestamp": "2025-12-05T20:45:15"
+  },
+  {
+    "name": "testfile_3.txt",
+    "file_name": "testfile_3.txt",
+    "size": 1024,
+    "entropy": 6.4909,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:16"
+  },
+  {
+    "name": "testfile_4.txt",
+    "file_name": "testfile_4.txt",
+    "size": 1024,
+    "entropy": 6.4869,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:17"
+  },
+  {
+    "name": "testfile_5.txt",
+    "file_name": "testfile_5.txt",
+    "size": 1024,
+    "entropy": 6.4695,
+    "level": "safe",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": false,
+    "ml_score": 0.2,
+    "final_level": "safe",
+    "timestamp": "2025-12-05T20:45:18"
+  },
+  {
+    "name": "testfile_6.txt",
+    "file_name": "testfile_6.txt",
+    "size": 1024,
+    "entropy": 6.4924,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:19"
+  },
+  {
+    "name": "testfile_7.txt",
+    "file_name": "testfile_7.txt",
+    "size": 1024,
+    "entropy": 6.4991,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:20"
+  },
+  {
+    "name": "testfile_8.txt",
+    "file_name": "testfile_8.txt",
+    "size": 1024,
+    "entropy": 6.4898,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:21"
+  },
+  {
+    "name": "testfile_9.txt",
+    "file_name": "testfile_9.txt",
+    "size": 1024,
+    "entropy": 6.4981,
+    "level": "suspicious",
+    "quarantined": false,
+    "quarantine_path": null,
+    "ml_anomaly": true,
+    "ml_score": -0.4,
+    "final_level": "suspicious",
+    "timestamp": "2025-12-05T20:45:22"
+  }
 ]
